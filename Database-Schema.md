@@ -23,7 +23,7 @@ Schema of PostgresQL database
 | createdAt | timestamp | not null|
 | updatedAt | timestamp | not null| 
 
-* `userid` references `users` table
+* `userId` references `users` table
 * `albumId` references `albums` table
 
 ## `comments`
