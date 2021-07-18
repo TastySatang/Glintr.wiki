@@ -4,7 +4,7 @@ Welcome to the AuthMe wiki!
 
 A clone of Flickr.
 
-## Feature List
+## [Feature List](https://github.com/TastySatang/AuthMe/wiki/Features)
 
 Shows lists of MVP features that I plan to add to the project
 
