@@ -52,4 +52,6 @@ Schema of PostgresQL database
 
 * `userId` references `users` table
 
+## `Database schema according to dbdiagrams.io`
+
 [[https://github.com/TastySatang/AuthMe/blob/main/frontend/public/schema.png]]
