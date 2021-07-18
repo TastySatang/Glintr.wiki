@@ -8,4 +8,7 @@ A clone of Flickr.
 
 Shows lists of MVP features that I plan to add to the project
 
-## Database Schema
+## [Database Schema](https://github.com/TastySatang/AuthMe/wiki/Database-Schema)
+
+postgresQL database schema
+
