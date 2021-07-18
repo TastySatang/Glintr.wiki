@@ -52,3 +52,4 @@ Schema of PostgresQL database
 
 * `userId` references `users` table
 
+[[https://github.com/TastySatang/AuthMe/blob/main/frontend/public/schema.png]]
