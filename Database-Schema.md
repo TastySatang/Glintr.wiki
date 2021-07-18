@@ -51,3 +51,4 @@ Schema of PostgresQL database
 | updatedAt | timestamp | not null |
 
 * `userId` references `users` table
+
