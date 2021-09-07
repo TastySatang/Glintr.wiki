@@ -1,4 +1,4 @@
-Welcome to the AuthMe wiki!
+Welcome to the Glintr wiki!
 
 # Glintr Project
 
